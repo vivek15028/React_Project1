@@ -1,0 +1,27 @@
+{
+  "name": "react_project",
+  "version": "1.0.0",
+  "description": "this is namste react by vivek",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vivek15028/React_Project1.git"
+  },
+  "keywords": [],
+  "author": "vivek",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/vivek15028/React_Project1/issues"
+  },
+  "homepage": "https://github.com/vivek15028/React_Project1#readme",
+  "devDependencies": {
+    "parcel": "^2.16.1"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "browesrslist":["last 2 Chormoe version"]
+}
