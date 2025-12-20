@@ -1,3 +1,49 @@
-#heading{
-    color: blue;
+.header{
+    display: flex;
+    justify-content: space-between;
+    border: 1px solid black;
+    padding: 5px;
+}
+.Logo>img{
+     width:100px; 
+}
+.Logo{
+    width:100px;
+}
+
+.NavItem>ul{
+display: flex;
+list-style-type: none;
+}
+
+.NavItem>ul>li{
+    margin:10px;
+    padding: 10px;
+}
+.res-card{
+    padding:5px;
+   
+    width:fit-content;
+    margin: 5px;
+   
+   
+}
+.res-card:hover{
+    cursor: pointer;
+   border: 1px solid black;
+}
+.res-logo{
+    margin:5px;
+    width: 100px;
+}
+.res-container{
+   
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.filter_btn{
+   margin: 5px;
+   cursor:pointer;
+    padding:10px;
 }
