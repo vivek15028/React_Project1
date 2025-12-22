@@ -47,3 +47,15 @@ list-style-type: none;
    cursor:pointer;
     padding:10px;
 }
+
+.Shimmer-Container{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.Shimmer-cards{
+    margin: 20px;
+    background-color: grey;
+    height:200px;
+    width:200px
+}
